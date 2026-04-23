@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+  <head>
+	<title> Cap_02 </title>
+		
+  </head>
+
+<body>
+  <h1>Cápitulo 2</h1>
+  <h2> Estruturando páginas web com HTML </h2>
+  <blockquote><h3><code> Junto com as folhas de estilo em cascata , a linguagem de programação de estilo e a linguagem de programação Java Script, a linguagem de marcação de hypertexto é uma das  três principais linguagens importantes  para o desenvolvimento front-end.  </code></h3></blockquote>
+<br>
+<h3>Neste capítulo, você aprenderá sobre a linguagem HTML, que é usada para definir a estrutura das páginas web.</h3>
+
+
+<h2>2.1 Introdução</h2>
+<p>O HTML é uma das três linguagens fundamentais para o desenvolvimento frontend, junto com CSS e JavaScript. Sua função é definir a estrutura das páginas web.</p>
+<br>
+<img src="ChatGPT Image 20 de abr. de 2026, 14_33_03.png" width= "600" heigth= "300" alt="Exemplo front-end">
+<dd><strong>Figura2.1</strong> HTML, uma das três importaantes linguagens para a Web, define a estrutura da pagina Web</dd>
+
+<h2>Versões principais do HTML</h2>
+<p>O HTML passou por várias versões importantes ao longo do tempo. A primeira versão foi publicada em 1992 por Tim Berners-Lee. Em 1997, o HTML 4.0 trouxe suporte ao CSS. O XHTML 1.0 reformulou o HTML com regras mais rígidas baseadas em XML. Por fim, o HTML5, lançado em 2014, é a versão mais importante, introduzindo novas funcionalidades e APIs web — é o padrão recomendado para uso atualmente.
+Hoje, o HTML é mantido como um "padrão vivo" (living standard) pelo grupo WHATWG, em colaboração com o W3C, sem número de versão fixo.</p>
+<p>Especificação oficial : <a href= "https://html.spec.whatwg.org/">Link</a></p>
+<br>
+<h2>Elementos e atributos</h2>
+<p>O HTML funciona com elementos compostos por uma tag de abertura e uma de fechamento. Por exemplo: <strong> &lt;h1&gt;Meu título &lt;/h1&gt; </strong>. Os atributos passam informações adicionais dentro da tag de abertura, no formato <strong> nome= "valor" </strong>.</p>
+<img src= "ChatGPT Image 21 de abr. de 2026, 11_52_17.png" width= "800" heigth= "700" alt= "Exemplo" >
+<dd><strong>Figura2.2</strong>Diagrama da estrutura de um elemento HTML, mostrando tag de abertura, atributo (nome e valor), conteúdo e tag de fechamento.</dd>
+
+<h2>Salvando páginas</h2>
+Páginas HTML são arquivos de texto simples com extensão <strong>.html</></strong> ou <strong>.htm.</strong> A página inicial de um site é convencionalmente chamada de <strong>index.html.</strong> Exemplo de página web simples exibida no Chrome. </dd>
+
+
+<p>Dica profissional: A maioria dos navegadores possui ferramentas de desenvolvedor que permitem inspecionar o código de qualquer página. No Chrome, acesse por:<strong> Exibir → Desenvolvedor → Ferramentas do Desenvolvedor</strong>.</p>
+
+<img src= "ChatGPT Image 21 de abr. de 2026, 12_07_30.png" width= "700" heigth= "700" alt= "Exemplo" >
+
+
+ <dd><strong>Figura2.2</strong>Exemplo de página web simples exibida no Chrome.</dd>
+<br>
+<h2>2.2 Os Elementos Mais Importantes</h2>
+<h3>Títulos, Parágrafos e Formatação de Texto</h3>
+<p>O HTML oferece 6 níveis de títulos: &lt;h1&gt; (maior) até &lt;h6&gt; (menor). Parágrafos são definidos com &lt;p&gt;. Para formatação de texto existem elementos como &lt;i&gt; (itálico), &lt;b&gt; (negrito), &lt;em&gt e &lt;strong&gt; (ênfase/destaque), &lt;sup&gt; (sobrescrito) e  &lt;sub&gt; (subscrito). Quebras de linha são feitas com &lt;br&gt;.</p>
+<h1>Listas</h1>
+Existem três tipos de listas em HTML: <br>
+<h3> Listas ordenadas (numeradas) usam &lt;ol&gt; com itens &lt;li&gt;.</h3>
+<ol> <li> Acordar
+     <li> Escovar dentes
+     <li> Tomar café
+     <li> Devocional
+     <li> Lavar Roupa
+
+</ol>
+<h3> Listas não ordenadas (com marcadores) usam &lt;ul&gt; com itens &lt;li&gt;.</h3>
+<lu type="disc">
+     <li> Macarrão
+     <li> Café e leite
+     <li> Carne Bovina
+     <li> Creme de leite
+     <li> Pratos
+     <li> Talheres
+</lu>
+<br>
+ <h3>Listas de definição usam &lt;dl&gt;, com &lt;dt&gt; para o termo e &lt;dd&gt; para a definição. </h3>
+
+<strong><p>- Exemplo de lista de definição com termos como CSS, DOM e HTML.</strong></p>
+
+  <strong><dt>CSS</dt> </strong>
+  <dd>Cascading Style Sheets - Linguagem utilizada para estilizar elementos HTML.</dd>
+  
+  <strong><dt>DOM</dt> </strong>
+  <dd>Document Object Model - Interface que representa documentos HTML como uma árvore de objetos.</dd>
+  
+ <strong><dt>HTML</dt></strong>
+  <dd>HyperText Markup Language - Linguagem padrão para criação de páginas web.</dd>
+</dl>
+ <br>
+<br>
+
+ 
+
+<strong><h3>Listas aninhadas permitem colocar uma lista dentro de outra, criando subníveis.
+</strong></h3>
+
+<strong><p> - Exemplo de lista aninhada com categorias (Frutas, Vegetais) e seus itens.</strong></p>
+<ul>
+  <li>Frutas
+    <ul>
+      <li>Maçã</li>
+      <li>Banana</li>
+      <li>Uva</li>
+    </ul>
+  </li>
+  <li>Vegetais
+    <ul>
+      <li>Cenoura</li>
+      <li>Alface</li>
+      <li>Brócolis</li>
+    </ul>
+  </li>
+</ul>
+
+
+
+
+<h2>2.2.3 Links </h2>
+<p>Os links são criados com o elemento &lt;a&gt; e o atributo href. Há três tipos:
+<strong>Links externos: apontam para outros sites, usando URLs completas</strong>. O atributo <mark>target="_blank" </mark>abre o link em uma nova aba.
+
+<strong><p>- Links exibidos como texto sublinhado pelo navegador (comportamento padrão).</p></strong>
+<a href="https://exemplo.com">Este é um link padrão</a>
+
+
+<p>Boa prática: O texto do link deve ser descritivo e significativo. Evite textos como <strong>"Clique aqui"</strong>. Prefira textos como <strong>"Detalhes do produto" ou "Ir para downloads"</strong>.
+Links relativos apontam para outras páginas do mesmo site, sem precisar incluir o domínio.</p>
+
+Links internos usam âncoras (atributo id) para navegar dentro da mesma página, usando href="#id_do_elemento". Muito útil em páginas longas.
+
+<h2>2.2.4 Imagens </h2>
+Imagens são incluídas com &lt;img&gt;, usando o atributo src para o caminho da imagem e alt para o texto alternativo — essencial para acessibilidade e leitores de tela. Desde o HTML5, é possível adicionar legendas usando &lt;figure&gt; e &lt;figcaption&gt;.
+
+<h2>2.2.5 Tabelas</h2>
+Tabelas organizam dados em linhas e colunas. Os elementos principais são &lt;table&gt;, &lt;tr&gt; (linha), &lt;td&gt; (célula de dados) e &lt;th&gt; (célula de cabeçalho). Para tabelas longas, recomenda-se usar &lt;thead&gt;, &lt;tbody&gt; e &lt;tfoot&gt; para melhor organização e acessibilidade.
+
+<p>É possível mesclar células usando colspan (mesclar colunas) e rowspan (mesclar linhas).</p>
+
+<h2>2.2.6 Formulários</h2>
+<p>Formulários são definidos com &lt;form&gt; e permitem enviar dados ao servidor. Os principais elementos de formulário são campos de texto &lt;put type="text"&gt;senha (type="password"), e-mail (type="email"), botões de opção (type="radio"), caixas de seleção (type="checkbox"), listas suspensas &lt;select+ option&gt;, áreas de texto &lt;(textarea)&gt; e botão de envio (type="submit").
+O atributo action define para onde os dados serão enviados; method define o método HTTP (geralmente POST). Os dados são enviados como pares nome-valor.</p>
+
+
+<h2>2.2.7 Outros Conceitos Importantes</h2>
+<p>Alguns conceitos adicionais relevantes:
+Elementos de bloco vs. inline: Elementos de bloco (como &lt;h1, &lt;p&gt;, ul&gt;) sempre começam em uma nova linha. Elementos inline (como &lt;b&gt;, &lt;a&gt;, &gt;,&lt;img&gt;) ficam na mesma linha.
+Agrupamentos: &lt;div&gt; agrupa elementos em bloco; &lt;span&gt; agrupa elementos inline. Ambos são muito usados para criar componentes de interface personalizados.
+Elementos estruturais (HTML5): &lt;header&gt;, &lt;footer&gt;, &lt;nav&gt;, &lt;article&gt;, &lt;aside&gt; e &lt;section&gt; permitem descrever a estrutura da página de forma mais semântica.
+Metadados: Dentro do &lt;head&gt;, o elemento &lt;meta&gt; define informações sobre a página (como palavras-chave e autor), relevantes para SEO.
+
+<h2>2.3 Resumo Final</h3>
+Os pontos-chave do capítulo são: o HTML é uma linguagem de marcação para definir a estrutura e o significado das páginas web; elementos são compostos por tags de abertura e fechamento; atributos passam informações adicionais; os elementos mais importantes incluem títulos, parágrafos, listas, links, imagens, tabelas e formulários.<br>
+Leituras recomendadas:
+
+🔗<a href= "https://wiki.selfhtml.org/">  Wiki SelfHTML </a> <br>
+🔗 <a href= " https://developer.mozilla.org/de/docs/Web/HTML">Mozilla Developer Network (MDN) </a>
+
+</body>
+
+</html>
