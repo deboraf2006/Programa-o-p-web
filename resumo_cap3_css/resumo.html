@@ -1,0 +1,132 @@
+<DOCTYPE html>
+<html>
+<head>
+	<title>resumo_css</title>
+
+<link href="resumo_css.css" type="text/css" rel= "stylesheet"/>
+
+</head>
+
+<body>
+<h1>Projetando paginas web com CSS</h1>
+<p>CSS é uma linguagem de estilo usada para controlar a aparência visual dos elementos HTML.Com ela é possivel definir fontes cores, espaçamentos bordas, layout e etc.</p>
+
+<h1>Estrutura de uma regra CSS</h1>
+<h3><strong>SELETOR:</strong> Define quais elementos HTML serão afetados.</h3>
+<h3><strong>DECLARAÇÃO:Define como esses elementos serão exibidos</strong></h3>
+<h3><strong>PROPIEDADE + VALOR: É o conteúdo da declaração</strong></h3>
+<img src = "img13.png" alt = "">
+
+<h1>Forma correta de incluir o CSS em paginas HTML.</h1>
+<strong>CSS EXTERNO:Forma mais recomendada - arquivos.css separado, reutilizavel em varios documentos.</strong>
+
+<p>EX:<strong>link href= "styles.css" type = "text/css" rel= "stylesheet"/></strong></p>
+<p>OBS: O link  sepre vai no <head>, para que o navegador carregue o css antes de exibir o conteúo da página </p>
+<h1>Seletores CSS: </h1>
+
+<table border = "10">
+<tr>
+
+<th>Tipo:</th>
+<th>Exemplo: </th>
+<th>Descrição: </th>
+</tr>
+
+<tr>
+ <td>Tipo</td>
+            <td>input { }</td>
+            <td>Seleciona elementos pela tag</td>
+        </tr>
+
+<tr>
+  <td>Classe</td>
+  <td>.valid {} </td>
+  <td>Seleciona pelo atributo class</td>
+  </tr>
+
+<tr>
+<td>ID</td>
+<td>#start {} </td>
+<td>Seleciona pelo atributi id</td>
+</tr>
+
+  <tr>
+            <td>Universal</td>
+            <td>* { }</td>
+            <td>Seleciona todos os elementos</td>
+        </tr>
+
+        <tr>
+            <td>Atributo</td>
+            <td>[type="text"] { }</td>
+            <td>Seleciona por atributo</td>
+        </tr>
+
+        <tr>
+            <td>Filho</td>
+            <td>body > ul { }</td>
+            <td>Filhos diretos</td>
+        </tr>
+
+        <tr>
+            <td>Descendente</td>
+            <td>body ul { }</td>
+            <td>Todos os descendentes</td>
+        </tr>
+
+        <tr>
+            <td>Irmão adjacente</td>
+            <td>h1 + p { }</td>
+            <td>Elemento imediatamente após</td>
+        </tr>
+
+        <tr>
+            <td>Irmão geral</td>
+            <td>h1 ~ p { }</td>
+            <td>Qualquer elemento após</td>
+        </tr>
+
+
+</table>
+
+<h2>Seletores podem ser combinados: <br>
+<img src="img1.png" alt= "exemplo">
+
+<h1>Cascata, Especificidade e Herança</h1>
+<ul>
+<li>Quando dois seletores iguais se aplicam ao mesmo elemento, o último definido prevalece.</li>
+<li>Quando dois seletores diferentes se aplicam, o mais específico prevalece.</li>
+<li>A especificidade é calculada com três contadores (A, B, C):</li>
+</ul>
+<br>
+<img src ="img2.png" alt="">
+<br>
+
+<p><code>Herança: Propriedades como color e font-family são herdados pelos filhos.Propriedades como border não herdadas.</code><p>
+<h1>Cores e Formatação de texto , forma de definir cores</h1>
+<img src= "img3.png" alt= "">
+<h1>3.5 Cores e formatação de texto</h1>
+<h3>Formas de definir cores</h3>
+<img src="imag4.png" alt= "">
+<h2>Propriedades de texto importantes:</h2>
+    <img src = "img5.png" alt = "">
+    <h2>Formatação de links com pseudo-classes:</h2>
+    <img src = "img6.png">
+<h1>3.6 Listas e Tabelas</h1>
+<h2>Listas não ordenadas:</h2>
+<img src= "img7.png">
+<h2>Listas ordenadas:</h2>
+<img src ="img8.png">
+<h2>Tabelas- propiedades mais importantes:</h2>
+<img src = "img9.png">
+<h1>Sistemas de Layout</h1>
+<h2>Float Layout : Elementos "flutuam" para esquerda ou direita dentro de um bloco pai:</h2>
+<img src = "img10.png">
+
+<h2>Flexbox Layout (unidimensional — recomendado para layouts simples)</h2>
+<img src = "img11.png">
+<h2>Grid Layout (bidimensional — recomendado para layouts complexos)</h2>
+<img src = "img12.png">
+
+</body>
+</html>
